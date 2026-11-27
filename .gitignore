@@ -28,3 +28,7 @@ maintenance/
 doc.md
 sync-doc.md
 .claude/settings.local.json
+
+# Pinned upstream assets fetched by npm prebuild/predev
+public/fonts/*.woff2
+public/screenshots/desktop/*.webp

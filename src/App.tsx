@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowRight, ArrowUpRight, Github, Moon, Sun, Copy, Check } from 'lucide-react'
+import { ArrowUpRight, Github, Moon, Sun, Copy, Check } from 'lucide-react'
 import { MotionConfig } from 'framer-motion'
 import { Hero } from '@/components/sections/Hero'
 import { Features } from '@/components/sections/Features'
