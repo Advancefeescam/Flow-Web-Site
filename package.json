@@ -7,7 +7,9 @@
         "dev": "vite",
         "build": "tsc && vite build",
         "preview": "vite preview",
-        "lint": "eslint ."
+        "lint": "eslint .",
+        "predev": "node scripts/fetch-assets.mjs",
+        "prebuild": "node scripts/fetch-assets.mjs"
     },
     "dependencies": {
         "clsx": "^2.1.1",
